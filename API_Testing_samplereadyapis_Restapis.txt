@@ -1,0 +1,37 @@
+Sample API Casestudie for practice:
+
+https://openweathermap.org/api
+
+
+https://dummy.restapiexample.com/
+
+
+https://blazeddemo.com
+
+
+
+Body data template : for post/delete/put :
+\"eve.holt@reqres.in\"
+
+{\"fildName\":\"value1\"}  // single field
+
+{"\email\":\"gayatrimis1@gmail.com\" ,
+"\password\":\"school100\",
+"\confirmedpasscode\":\"school100\"
+}
+
+"{"\email\":\"gayatrimis1@gmail.com\" ,
+"\password\":\"school100\",
+"\confirmedpasscode\":\"school100\"
+}
+"
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,4 @@
+{
+    "name": "trainingusr1",
+    "job": "trainer1"
+}
